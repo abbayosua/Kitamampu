@@ -10,7 +10,7 @@ const slides = [
     description:
       "Bergotong royong membantu saudara-saudara kita yang terdampak bencana alam. Setiap donasi sangat berarti bagi mereka.",
     ctaText: "Donasi Sekarang",
-    image: "https://picsum.photos/seed/kitabisa-hero1/1200/600",
+    image: "https://loremflickr.com/1200/600/charity,volunteers/all",
   },
   {
     title: "Zakat Fitrah Online",
@@ -18,7 +18,7 @@ const slides = [
     description:
       "Tunaikan zakat fitrah kamu secara online dengan mudah dan amanah melalui Kitabisa. Berbagi kebaikan di bulan suci.",
     ctaText: "Bayar Zakat",
-    image: "https://picsum.photos/seed/kitabisa-hero2/1200/600",
+    image: "https://loremflickr.com/1200/600/mosque,ramadan/all",
   },
   {
     title: "Galang Dana untuk Siapa Saja",
@@ -26,7 +26,7 @@ const slides = [
     description:
       "Buat penggalangan dana untuk kebutuhan medis, pendidikan, bencana alam, dan berbagai kebaikan lainnya.",
     ctaText: "Mulai Galang Dana",
-    image: "https://picsum.photos/seed/kitabisa-hero3/1200/600",
+    image: "https://loremflickr.com/1200/600/community,people/all",
   },
 ];
 

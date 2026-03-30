@@ -10,11 +10,11 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "picsum.photos",
+        hostname: "loremflickr.com",
       },
       {
         protocol: "https",
-        hostname: "fastly.picsum.photos",
+        hostname: "cdn.loremflickr.com",
       },
       {
         protocol: "https",
